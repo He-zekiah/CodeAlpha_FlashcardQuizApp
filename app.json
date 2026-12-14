@@ -1,1 +1,12 @@
-{ "expo": { "name": "Flashcard Quiz", "slug": "codealpha-flashcard-quiz", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light" } }
+{
+  "expo": {
+    "name": "Flashcard Quiz",
+    "slug": "codealpha-flashcard-quiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
