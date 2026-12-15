@@ -1,6 +1,6 @@
 # CodeAlpha_FlashcardQuizApp
 
-Flashcard Quiz mobile app built with React Native (Expo) for the CodeAlpha App Development Internship, Task 1.
+Flashcard Quiz mobile app built with React Native (Expo) for the CodeAlpha App Development Internship, Task 1. Developed with AI assistance (code generation and debugging).
 
 ## Features
 - Question on the front, answer revealed with a "Show Answer" button
